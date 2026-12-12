@@ -1,0 +1,12 @@
+[package]
+name = "programmable-event-runtime"
+version = "0.1.0"
+edition = "2024"
+description = "A pluggable execution layer for event-driven applications."
+license = "MIT"
+repository = "https://github.com/ZiDiYao/programmable-event-runtime"
+
+[dependencies]
+serde = "1.0.230"
+serde_json = "1.0.157"
+tokio = "1.54.2"
